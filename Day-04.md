@@ -47,7 +47,7 @@ name: Run Super-Linter uses: github/super-linter@v6 env: DEFAULT_BRANCH: main GI
 8)install the go in chrome "go download". 
 9)login in go. 
 10) create a file name "main.go". 
-11) in main.go file write the code, CODE: import (### "fmt" "log" "net/http" ) func main() { http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) { switch r.URL.Path { case "/hello": fmt.Fprintf(w, "Hello, World!") case "/name": fmt.Fprintf(w, "Sahika pathan") case "/RegNumber": fmt.Fprintf(w, "18") case "/Department": fmt.Fprintf(w, "BCA") case "/Color": fmt.Fprintf(w, "Black") default: http.NotFound(w, r) } })
+11) in main.go file write the code, CODE: import (### "fmt" "log" "net/http" ) func main() { http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) { switch r.URL.Path { case "/hello": fmt.Fprintf(w, "Hello, World!") case "/name": fmt.Fprintf(w, "harshada") case "/RegNumber": fmt.Fprintf(w, "18") case "/Department": fmt.Fprintf(w, "BCA") case "/Color": fmt.Fprintf(w, "Black") default: http.NotFound(w, r) } })
 
 fmt.Printf("Server running (port=8080), route: [http://localhost:8080/hello\n](http://localhost:8080/hello%5Cn)") if err := http.ListenAndServe(":8080", nil); err != nil { log.Fatal(err) }} Step1- cd/var/www/html Step2- Add an index.
 html file in this directory Step3- systemctl start apache2 Step4- ifconfig Step5- systemd/system/apache2.service;en> Active Step6- systemctl stop apache2 Step7- service apache2 start Step8- service apache2 status Step9- service apache2 stop
