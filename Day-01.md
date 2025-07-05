@@ -1,4 +1,4 @@
-Welcome to the Harshada-03 wiki!
+
 sudo su
 passwork (root @Kali)-[/home/tenet]
 Is (does least out the folder)
